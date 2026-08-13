@@ -1,0 +1,8 @@
+transformers
+datasets
+torch
+fastapi
+uvicorn
+numpy
+pandas
+tqdm
